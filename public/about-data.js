@@ -12,7 +12,7 @@
 window.STOATWORKS_ABOUT = Object.assign({
   "name": "LEQtion",
   "slug": "leqtion",
-  "version": "v0.2.0",
+  "version": "v0.1.4",
   "hook": "Sound level meter and dual-channel analyser",
   "licence": "MIT",
   "guide": "https://stoatworks-labs.com/software/leqtion/guide/",
