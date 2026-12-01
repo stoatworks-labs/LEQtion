@@ -256,17 +256,17 @@ have this problem.
 
 ## Download
 
-**[v0.1.3](https://github.com/stoatworks-labs/LEQtion/releases/tag/v0.1.3)** — prebuilt for macOS. Pick your platform:
+**[v0.1.4](https://github.com/stoatworks-labs/LEQtion/releases/tag/v0.1.4)** — prebuilt for macOS. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Apple Silicon, Intel</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Apple Silicon · .dmg disk image | [`leqtion-0.1.3-macos-aarch64.dmg`](https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.3/leqtion-0.1.3-macos-aarch64.dmg) | 3.8 MB |
-| Intel · .dmg disk image | [`leqtion-0.1.3-macos-x86_64.dmg`](https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.3/leqtion-0.1.3-macos-x86_64.dmg) | 4.3 MB |
-| Apple Silicon · .zip archive | [`leqtion-0.1.3-macos-aarch64.zip`](https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.3/leqtion-0.1.3-macos-aarch64.zip) | 3.8 MB |
-| Intel · .zip archive | [`leqtion-0.1.3-macos-x86_64.zip`](https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.3/leqtion-0.1.3-macos-x86_64.zip) | 4.3 MB |
+| Apple Silicon · .dmg disk image | [`leqtion-0.1.4-macos-aarch64.dmg`](https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.4/leqtion-0.1.4-macos-aarch64.dmg) | 3.9 MB |
+| Intel · .dmg disk image | [`leqtion-0.1.4-macos-x86_64.dmg`](https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.4/leqtion-0.1.4-macos-x86_64.dmg) | 4.4 MB |
+| Apple Silicon · .zip archive | [`leqtion-0.1.4-macos-aarch64.zip`](https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.4/leqtion-0.1.4-macos-aarch64.zip) | 3.9 MB |
+| Intel · .zip archive | [`leqtion-0.1.4-macos-x86_64.zip`](https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.4/leqtion-0.1.4-macos-x86_64.zip) | 4.4 MB |
 
 </details>
 
