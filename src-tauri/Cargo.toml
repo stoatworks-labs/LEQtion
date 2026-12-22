@@ -13,13 +13,14 @@ name = "leqtion_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [workspace]
-members = ["crates/diag", "crates/leqtion-dsp", "crates/leqtion-audio"]
+members = ["crates/diag", "crates/permissions", "crates/leqtion-dsp", "crates/leqtion-audio"]
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
 
 [dependencies]
 diag = { path = "crates/diag" }
+permissions = { path = "crates/permissions" }
 leqtion-dsp = { path = "crates/leqtion-dsp" }
 leqtion-audio = { path = "crates/leqtion-audio" }
 tauri = { version = "2", features = [] }

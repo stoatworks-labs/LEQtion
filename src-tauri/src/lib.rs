@@ -671,6 +671,11 @@ pub fn run() {
                 settings: Mutex::new(settings),
                 settings_path,
             });
+
+            permissions::check_at_launch(&[permissions::Request::new(
+                permissions::Permission::Microphone,
+                "Without it, every audio input reads as digital silence and nothing can be measured.",
+            )]);
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![

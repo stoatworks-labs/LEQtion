@@ -43,6 +43,8 @@ src-tauri/
                                leq.rs        sliding, elapsed and periodic LEQs
   crates/leqtion-audio/      cpal capture, host/device enumeration, lock-free ring.
   crates/diag/               Vendored fleet logging/crash crate. Don't edit here.
+  crates/permissions/        Vendored from av-launcher: the macOS permission check at
+                               launch. Don't edit here.
   examples/meter.rs          Whole chain, no window. The end-to-end check.
 ```
 
